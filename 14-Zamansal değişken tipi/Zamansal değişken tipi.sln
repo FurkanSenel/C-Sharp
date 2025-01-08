@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zamansal değişken tipi", "Zamansal değişken tipi\Zamansal değişken tipi.csproj", "{60FA448C-2F6E-44CB-9645-17AF02C73711}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60FA448C-2F6E-44CB-9645-17AF02C73711}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60FA448C-2F6E-44CB-9645-17AF02C73711}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60FA448C-2F6E-44CB-9645-17AF02C73711}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60FA448C-2F6E-44CB-9645-17AF02C73711}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {878B2DE7-E75D-4089-A6E1-32EC19390575}
+	EndGlobalSection
+EndGlobal
