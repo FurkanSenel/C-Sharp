@@ -242,7 +242,7 @@ namespace Karar_yapıları
 //değişken = (koşul)? dogru_durum:yanlis_durum;
 
 int a = Convert.ToInt32(Console.ReadLine());
-string Metin = a == 53?"Gidiş yönü Rize'ye": Gidiş yönü farklı bir yer";
+string Metin = a == 53?"Gidiş yönü Rize'ye": "Gidiş yönü farklı bir yer";
 Console.WriteLine(Metin);
 
 
