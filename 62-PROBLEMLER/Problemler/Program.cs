@@ -737,74 +737,16 @@ namespace Problemler
             }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+//Kullanıcı tarafından girilen Sayının Tam Kökünü Bulma:
+int gs1 = Convert.ToInt32(Console.ReadLine());
+for (int i = 1; i < gs1; i++)
+{
+    if (i * i == gs1)
+    {
+        Console.WriteLine("Tam Kökü : {0}", i);
+        break; // Kök bulunduğunda döngüden çıkılır.
+    }
+}
 
 
 
