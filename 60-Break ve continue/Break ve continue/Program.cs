@@ -38,6 +38,23 @@ namespace Break_ve_continue
             }
 
 
+for (int i = 0; i < 6; i++)
+{
+    if (i == 4)
+    {
+        break; // Döngüyü tamamen sonlandırır.
+    }
+    Console.WriteLine(i);
+}
+Console.WriteLine("*******************************************");
+for (int i = 0; i < 6; i++)
+{
+    if (i == 4)
+    {
+        continue; // Sadece 4 değerinde döngünün o adımı atlanır.
+    }
+    Console.WriteLine(i);
+}
 
 
         }
