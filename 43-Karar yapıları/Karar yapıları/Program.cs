@@ -239,7 +239,6 @@ namespace Karar_yapıları
 
 
 //Ternary Operatörü
-
 //değişken = (koşul)? dogru_durum:yanlis_durum;
 
 int a = Convert.ToInt32(Console.ReadLine());
