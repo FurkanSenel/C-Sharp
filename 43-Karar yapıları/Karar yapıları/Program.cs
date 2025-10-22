@@ -280,6 +280,25 @@ switch (a)
 
 }
 
+Console.Write("Birinci Sayı: ");
+int a = Convert.ToInt32(Console.ReadLine());
+Console.Write("İkinci Sayı: ");
+int b = Convert.ToInt32(Console.ReadLine());
+if (a > b)
+{
+    Console.WriteLine("Girdiğiniz Büyük Sayı: {0}", a);
+    Console.WriteLine("Girdiğiniz Küçük Sayı: {0}", b);
+}
+else if (b > a)
+{
+    Console.WriteLine("Girdiğiniz Büyük Sayı: {0}", b);
+    Console.WriteLine("Girdiğiniz Küçük Sayı: {0}", a);
+}
+else
+{
+    Console.WriteLine("Girilen iki sayı eşittir: {0}", a);
+}
+
 
         }
     }
