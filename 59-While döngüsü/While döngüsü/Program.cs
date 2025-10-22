@@ -118,6 +118,13 @@ while (true)  // Koşul her zaman "true" olduğu için döngü sonsuz çalışı
     i++;
 }
 
+//Sonsuz döngü
+ulong i = 0;
+while (true)
+{
+    Console.WriteLine("Hello : {0} ", i);
+    i++;
+}
 
         }
         
