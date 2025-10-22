@@ -155,6 +155,22 @@ namespace Problemler
                 Console.WriteLine("üçgenin çevresi : " + ucgen_uzunluk);
                 Console.ReadLine();
             }
+
+//Örnek - Kullanıcıdan Veri Alarak dikdörtgen Alan ve Çevre Hesaplama:
+{
+Console.Write("Kısa Kenarı Giriniz: ");
+double kisa = Convert.ToDouble(Console.ReadLine());
+Console.Write("Uzun Kenarı Giriniz: ");
+double uzun = Convert.ToDouble(Console.ReadLine());
+double alan = kisa * uzun;
+double cevre = (kisa + uzun) * 2;
+Console.WriteLine("Alan: {0}", alan);
+Console.WriteLine("Çevre: {0}", cevre);
+
+//Dikdörtgenin alanı = kısa * uzun
+//Dikdörtgenin çevresi = (kısa + uzun) * 2
+}
+
             //silindir alanını bulan program
             //2*3.14*(r+h)
             {
