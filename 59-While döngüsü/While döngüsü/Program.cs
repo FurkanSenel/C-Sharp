@@ -109,6 +109,16 @@ namespace While_döngüsü
                     }
                 }
             }
+
+//Sonsuz Döngü:
+ulong i = 0;
+while (true)  // Koşul her zaman "true" olduğu için döngü sonsuz çalışır
+{
+    Console.WriteLine("Hello : {0} ", i);
+    i++;
+}
+
+
         }
         
         
