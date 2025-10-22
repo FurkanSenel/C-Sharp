@@ -70,11 +70,23 @@ namespace For_döngüsü
                 Console.ReadLine();
             }
             
+//Girilen İki Sayı Arasındaki Çift Sayıları Bulma:
+Console.Write("Birinci Sayı: ");
+int bs1 = Convert.ToInt32(Console.ReadLine());
+Console.Write("İkinci Sayı: ");
+int is2 = Convert.ToInt32(Console.ReadLine());
+int k = bs1 > is2 ? is2 : bs1;
+int b = bs1 > is2 ? bs1 : is2;
+for (int i = k; i <= b; i++)
+{
+    if (i % 2 == 0)
+    {
+        Console.WriteLine(i);
+    }
+}
+
 
         }
-
-
-
 
     }
 }
