@@ -76,6 +76,20 @@ namespace Long_veri_tipi
             Console.ReadLine();
 
 
+//ulong
+
+{
+            ulong birinci = 123;
+            ulong ikinci = 1234567890123;
+            ulong maxUlongDegeri = ulong.MaxValue;
+            ulong minUlongDegeri = ulong.MinValue;
+ 
+            Console.WriteLine("Birinci degisken: " + birinci);
+            Console.WriteLine("Ikinci degisken: " + ikinci);
+            Console.WriteLine("Maksimum deger: " + maxUlongDegeri);
+            Console.WriteLine("Minimum deger: " + minUlongDegeri);
+        }
+
 
 
 
