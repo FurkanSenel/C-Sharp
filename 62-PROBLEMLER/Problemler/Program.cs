@@ -738,7 +738,7 @@ namespace Problemler
 
 
 //Kullanıcı tarafından girilen Sayının Tam Kökünü Bulma:
-int gs1 = Convert.ToInt32(Console.ReadLine());
+double gs1 = Convert.ToDouble(Console.ReadLine());
 for (int i = 1; i < gs1; i++)
 {
     if (i * i == gs1)
