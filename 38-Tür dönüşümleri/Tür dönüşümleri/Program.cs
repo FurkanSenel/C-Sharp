@@ -142,9 +142,9 @@ namespace Tür_dönüşümleri
                 Console.WriteLine("birinci sayıyı giriniz");
             string sayi23 = Console.ReadLine();
             Console.WriteLine("ikinci sayıyı giriniz");
-            Console.WriteLine(sayi13.GetType());
+            Console.WriteLine(sayi23.GetType());
             string sayi24 = Console.ReadLine();
-            Console.WriteLine(sayi14.GetType());
+            Console.WriteLine(sayi24.GetType());
             int sayi1int = Convert.ToInt32(sayi23);
             int sayi2int = int.Parse(sayi24);
             Console.WriteLine(sayi2int.GetType());
