@@ -223,7 +223,7 @@ namespace Karar_yapıları
             }
             else if (hız >= 41 && hız <= 55)
             {
-                Console.WriteLine("insansız hava yavaş kalkıyor");
+                Console.WriteLine("insansız hava aracı yavaş kalkıyor");
                 Console.ReadLine();
             }
             else if (hız >= 56 && hız <= 65)
