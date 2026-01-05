@@ -754,6 +754,7 @@ Console.WriteLine("Çevre: {0}", cevre);
 
 
 //Kullanıcı tarafından girilen Sayının Tam Kökünü Bulma:
+
 double gs1 = Convert.ToDouble(Console.ReadLine());
 for (int i = 1; i < gs1; i++)
 {
@@ -764,7 +765,23 @@ for (int i = 1; i < gs1; i++)
     }
 }
 
+//kullanıcının girdiği üslü sayıyı hesaplama:
 
+int a, b;
+int sonuc = 1;
+
+Console.Write("Taban sayıyı gir: ");
+a = Convert.ToInt32(Console.ReadLine());
+
+Console.Write("Üs sayıyı gir: ");
+b = Convert.ToInt32(Console.ReadLine());
+
+for (int i = 1; i <= b; i++)
+{
+    sonuc = sonuc * a;
+}
+
+Console.WriteLine("Sonuç = " + sonuc);
 
         }
     }
