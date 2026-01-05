@@ -782,6 +782,26 @@ for (int i = 1; i <= b; i++)
 }
 
 Console.WriteLine("Sonuç = " + sonuc);
+}
+
+//Belirlenen koordinatlara kutu çizen program
+
+Static void kutu (int x1, int y1, int x2, int y2) 
+{
+for (int i = y1; i<=y2; i++)
+{
+Console.SetCursorPosition(i, x1);
+Console.WriteLine("*");
+Console.SetCursorPosition(i, x2);
+Console.WriteLine("*");
+}
+Console.WriteLine();
+}
+Static void main(string [] args)
+{
+kutu(1,1,10,20);
+kutu(10,40,15,80);
+}
 
         }
     }
