@@ -821,6 +821,30 @@ int [] dizi = new int[]{1,55,3,8,2,4};
 Console.WriteLine(enbuyuk(dizi));
 }
 
+//10 tane 20 ile 50 arasında rastgele sayı üretip ekrana yazdıran program
+
+static int[] SayiUret(int adet, int min, int max)
+{
+    Random r = new Random();
+    int[] dizi = new int[adet];
+
+    for (int i = 0; i < adet; i++)
+    {
+        dizi[i] = r.Next(min, max + 1);
+    }
+
+    return dizi;
+}
+
+static void Main(string[] args)
+{
+    int[] sayilar = SayiUret(10, 20, 50);
+
+    for (int i = 0; i < sayilar.Length; i++)
+    {
+        Console.WriteLine(sayilar[i]);
+    }
+}
 
 
         }
