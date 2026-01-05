@@ -803,6 +803,26 @@ kutu(1,1,10,20);
 kutu(10,40,15,80);
 }
 
+//Bir int dizisi içindeki en büyük elemanı bulup ekrana yazdıran program
+
+Static int enbuyuk(int [] a)
+{
+İnt enb = a[0];
+for(int i=0; i<a.Lenght; i++)
+{
+İf(a[i]>enb)
+enb = a[i];
+}
+return enb;
+}
+static void main(string [] args)
+{
+int [] dizi = new int[]{1,55,3,8,2,4};
+Console.WriteLine(enbuyuk(dizi));
+}
+
+
+
         }
     }
 }
